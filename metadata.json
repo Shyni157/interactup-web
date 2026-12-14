@@ -1,0 +1,6 @@
+{
+  "name": "InteractUp — Accelerating Potential",
+  "description": "A 100% free global and Pan-India public speaking, debate, leadership, live-project, and community networking ecosystem for students, working professionals, and founders.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
